@@ -4,7 +4,7 @@
     "ticker": "ACEUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 0.08,
+    "price": 0.0829,
     "triggers": [
       "IMPULSE"
     ],
@@ -12,8 +12,8 @@
     "volume_ratio": 4.73,
     "roc_pct": -13.68,
     "ema_stack": true,
-    "timestamp": "2026-11-29T01:51:31.762590+00:00",
+    "timestamp": "2026-11-29T18:30:30.780784+00:00",
     "first_detected": "2026-11-29T01:51:31.762590+00:00",
-    "last_updated": "2026-11-29T01:51:31.762590+00:00"
+    "last_updated": "2026-11-29T18:30:30.780784+00:00"
   }
 ]
