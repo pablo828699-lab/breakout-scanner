@@ -1,53 +1,19 @@
 [
   {
     "type": "radar",
-    "ticker": "CPER",
-    "market": "US_EQUITIES",
+    "ticker": "ACEUSDT",
+    "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 32.509998,
+    "price": 0.08,
     "triggers": [
-      "DONCHIAN_15"
+      "IMPULSE"
     ],
-    "adx": 32.6,
-    "volume_ratio": 1.19,
-    "roc_pct": -13.88,
-    "ema_stack": false,
-    "timestamp": "2026-11-26T19:58:58.839571+00:00",
-    "first_detected": "2026-11-26T19:58:58.839571+00:00",
-    "last_updated": "2026-11-26T19:58:58.839571+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "PPLT",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 11.56,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 33.9,
-    "volume_ratio": 1.66,
-    "roc_pct": -17.36,
+    "adx": 53.7,
+    "volume_ratio": 4.73,
+    "roc_pct": -13.68,
     "ema_stack": true,
-    "timestamp": "2026-11-26T19:58:58.136891+00:00",
-    "first_detected": "2026-11-26T19:58:58.136891+00:00",
-    "last_updated": "2026-11-26T19:58:58.136891+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "MSTR",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 79.959999,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 33.9,
-    "volume_ratio": 1.21,
-    "roc_pct": -35.95,
-    "ema_stack": true,
-    "timestamp": "2026-11-26T19:58:50.991817+00:00",
-    "first_detected": "2026-11-26T19:58:50.991817+00:00",
-    "last_updated": "2026-11-26T19:58:50.991817+00:00"
+    "timestamp": "2026-11-29T01:51:31.762590+00:00",
+    "first_detected": "2026-11-29T01:51:31.762590+00:00",
+    "last_updated": "2026-11-29T01:51:31.762590+00:00"
   }
 ]
