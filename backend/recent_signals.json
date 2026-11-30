@@ -1,6 +1,23 @@
 [
   {
     "type": "radar",
+    "ticker": "ONDOUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.2771,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 35.5,
+    "volume_ratio": 1.77,
+    "roc_pct": -6.74,
+    "ema_stack": true,
+    "timestamp": "2026-11-30T01:05:10.750068+00:00",
+    "first_detected": "2026-11-30T01:05:10.750068+00:00",
+    "last_updated": "2026-11-30T01:05:10.750068+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "ACEUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
