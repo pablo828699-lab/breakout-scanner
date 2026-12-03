@@ -4,67 +4,33 @@
     "ticker": "FXE",
     "market": "US_EQUITIES",
     "direction": "DOWN",
-    "price": 100.209999,
+    "price": 99.82,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 32.8,
-    "volume_ratio": 0.51,
-    "roc_pct": -1.27,
+    "adx": 34.1,
+    "volume_ratio": 0.64,
+    "roc_pct": -1.56,
     "ema_stack": true,
-    "timestamp": "2026-12-02T14:53:50.026257+00:00",
-    "first_detected": "2026-12-02T14:53:50.026257+00:00",
-    "last_updated": "2026-12-02T14:53:50.026257+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "BE",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 224.559006,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 27.3,
-    "volume_ratio": 2.24,
-    "roc_pct": 28.17,
-    "ema_stack": false,
-    "timestamp": "2026-12-02T14:53:47.135226+00:00",
-    "first_detected": "2026-12-02T14:53:47.135226+00:00",
-    "last_updated": "2026-12-02T14:53:47.135226+00:00"
+    "timestamp": "2026-12-03T17:00:48.293628+00:00",
+    "first_detected": "2026-12-03T17:00:48.293628+00:00",
+    "last_updated": "2026-12-03T17:00:48.293628+00:00"
   },
   {
     "type": "radar",
     "ticker": "PLTR",
     "market": "US_EQUITIES",
     "direction": "UP",
-    "price": 182.25,
+    "price": 184.524994,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 23.6,
-    "volume_ratio": 1.05,
-    "roc_pct": 12.57,
+    "adx": 22.5,
+    "volume_ratio": 0.72,
+    "roc_pct": 17.42,
     "ema_stack": true,
-    "timestamp": "2026-12-02T14:53:44.920972+00:00",
-    "first_detected": "2026-12-02T14:53:44.920972+00:00",
-    "last_updated": "2026-12-02T14:53:44.920972+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "MSFT",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 473.394989,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 20.3,
-    "volume_ratio": 1.16,
-    "roc_pct": -8.21,
-    "ema_stack": false,
-    "timestamp": "2026-12-02T14:53:41.946098+00:00",
-    "first_detected": "2026-12-02T14:53:41.946098+00:00",
-    "last_updated": "2026-12-02T14:53:41.946098+00:00"
+    "timestamp": "2026-12-03T17:00:43.418491+00:00",
+    "first_detected": "2026-12-03T17:00:43.418491+00:00",
+    "last_updated": "2026-12-03T17:00:43.418491+00:00"
   }
 ]
