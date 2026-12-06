@@ -1,6 +1,74 @@
 [
   {
     "type": "radar",
+    "ticker": "NEARUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 2.859,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 22.1,
+    "volume_ratio": 2.24,
+    "roc_pct": -7.69,
+    "ema_stack": false,
+    "timestamp": "2026-12-06T09:52:45.022478+00:00",
+    "first_detected": "2026-12-05T01:31:37.290226+00:00",
+    "last_updated": "2026-12-06T09:52:45.022478+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "DOGEUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.04618,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 46.1,
+    "volume_ratio": 3.78,
+    "roc_pct": -20.48,
+    "ema_stack": true,
+    "timestamp": "2026-12-06T09:52:43.757496+00:00",
+    "first_detected": "2026-12-04T09:07:48.054527+00:00",
+    "last_updated": "2026-12-06T09:52:43.757496+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ETHUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 1402.56,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 47.4,
+    "volume_ratio": 4.32,
+    "roc_pct": -21.44,
+    "ema_stack": true,
+    "timestamp": "2026-12-06T09:52:42.695227+00:00",
+    "first_detected": "2026-12-04T09:07:46.383708+00:00",
+    "last_updated": "2026-12-06T09:52:42.695227+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "BTCUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 44396.84,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 52.7,
+    "volume_ratio": 3.83,
+    "roc_pct": -28.75,
+    "ema_stack": true,
+    "timestamp": "2026-12-06T09:52:41.835113+00:00",
+    "first_detected": "2026-12-04T09:07:45.537893+00:00",
+    "last_updated": "2026-12-06T09:52:41.835113+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "ZECUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
@@ -125,23 +193,6 @@
   },
   {
     "type": "radar",
-    "ticker": "NEARUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 2.749,
-    "triggers": [
-      "IMPULSE"
-    ],
-    "adx": 22.2,
-    "volume_ratio": 1.99,
-    "roc_pct": 2.04,
-    "ema_stack": false,
-    "timestamp": "2026-12-05T19:04:00.509303+00:00",
-    "first_detected": "2026-12-05T01:31:37.290226+00:00",
-    "last_updated": "2026-12-05T19:04:00.509303+00:00"
-  },
-  {
-    "type": "radar",
     "ticker": "ADAUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
@@ -178,24 +229,6 @@
   },
   {
     "type": "radar",
-    "ticker": "DOGEUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 0.0435,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 44.9,
-    "volume_ratio": 3.07,
-    "roc_pct": -14.97,
-    "ema_stack": true,
-    "timestamp": "2026-12-05T19:03:58.140909+00:00",
-    "first_detected": "2026-12-04T09:07:48.054527+00:00",
-    "last_updated": "2026-12-05T19:03:58.140909+00:00"
-  },
-  {
-    "type": "radar",
     "ticker": "SOLUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
@@ -211,41 +244,5 @@
     "timestamp": "2026-12-05T19:03:57.385956+00:00",
     "first_detected": "2026-12-04T09:07:47.291271+00:00",
     "last_updated": "2026-12-05T19:03:57.385956+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ETHUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 1327.9,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 46.0,
-    "volume_ratio": 3.27,
-    "roc_pct": -15.81,
-    "ema_stack": true,
-    "timestamp": "2026-12-05T19:03:56.664924+00:00",
-    "first_detected": "2026-12-04T09:07:46.383708+00:00",
-    "last_updated": "2026-12-05T19:03:56.664924+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "BTCUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 43496.29,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 51.0,
-    "volume_ratio": 4.29,
-    "roc_pct": -23.95,
-    "ema_stack": true,
-    "timestamp": "2026-12-05T19:03:55.980015+00:00",
-    "first_detected": "2026-12-04T09:07:45.537893+00:00",
-    "last_updated": "2026-12-05T19:03:55.980015+00:00"
   }
 ]
