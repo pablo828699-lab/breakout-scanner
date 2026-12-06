@@ -1,6 +1,23 @@
 [
   {
     "type": "radar",
+    "ticker": "ZECUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 834.53,
+    "triggers": [
+      "IMPULSE"
+    ],
+    "adx": 24.8,
+    "volume_ratio": 1.72,
+    "roc_pct": 7.23,
+    "ema_stack": false,
+    "timestamp": "2026-12-06T01:28:24.555944+00:00",
+    "first_detected": "2026-12-06T01:28:24.555944+00:00",
+    "last_updated": "2026-12-06T01:28:24.555944+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "PUMPUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
