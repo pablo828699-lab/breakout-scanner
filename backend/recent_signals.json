@@ -1,19 +1,19 @@
 [
   {
     "type": "radar",
-    "ticker": "ENAUSDT",
+    "ticker": "NEARUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 0.0992,
+    "price": 2.527,
     "triggers": [
-      "IMPULSE"
+      "DONCHIAN_15"
     ],
-    "adx": 33.9,
-    "volume_ratio": 2.38,
-    "roc_pct": 0.6,
-    "ema_stack": true,
-    "timestamp": "2026-12-10T11:02:01.017156+00:00",
-    "first_detected": "2026-12-10T11:02:01.017156+00:00",
-    "last_updated": "2026-12-10T11:02:01.017156+00:00"
+    "adx": 22.4,
+    "volume_ratio": 0.33,
+    "roc_pct": -21.3,
+    "ema_stack": false,
+    "timestamp": "2026-12-13T05:01:27.968860+00:00",
+    "first_detected": "2026-12-13T05:01:27.968860+00:00",
+    "last_updated": "2026-12-13T05:01:27.968860+00:00"
   }
 ]
