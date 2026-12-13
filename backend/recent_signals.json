@@ -4,7 +4,7 @@
     "ticker": "NEARUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 2.527,
+    "price": 2.521,
     "triggers": [
       "DONCHIAN_15"
     ],
@@ -12,8 +12,8 @@
     "volume_ratio": 0.33,
     "roc_pct": -21.3,
     "ema_stack": false,
-    "timestamp": "2026-12-13T05:01:27.968860+00:00",
+    "timestamp": "2026-12-13T20:53:41.153417+00:00",
     "first_detected": "2026-12-13T05:01:27.968860+00:00",
-    "last_updated": "2026-12-13T05:01:27.968860+00:00"
+    "last_updated": "2026-12-13T20:53:41.153417+00:00"
   }
 ]
