@@ -1,6 +1,23 @@
 [
   {
     "type": "radar",
+    "ticker": "ONDOUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.1985,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 40.2,
+    "volume_ratio": 1.11,
+    "roc_pct": -10.38,
+    "ema_stack": true,
+    "timestamp": "2026-12-16T22:53:38.395231+00:00",
+    "first_detected": "2026-12-15T07:18:30.486862+00:00",
+    "last_updated": "2026-12-16T22:53:38.395231+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "EWJ",
     "market": "US_EQUITIES",
     "direction": "DOWN",
@@ -151,22 +168,5 @@
     "timestamp": "2026-12-16T15:03:10.428003+00:00",
     "first_detected": "2026-12-16T15:03:10.428003+00:00",
     "last_updated": "2026-12-16T15:03:10.428003+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ONDOUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 0.203,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 40.2,
-    "volume_ratio": 1.11,
-    "roc_pct": -10.38,
-    "ema_stack": true,
-    "timestamp": "2026-12-16T03:27:24.802274+00:00",
-    "first_detected": "2026-12-15T07:18:30.486862+00:00",
-    "last_updated": "2026-12-16T03:27:24.802274+00:00"
   }
 ]
