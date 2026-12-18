@@ -1,138 +1,104 @@
 [
   {
     "type": "radar",
-    "ticker": "FXY",
+    "ticker": "BB",
     "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 56.720001,
+    "direction": "UP",
+    "price": 12.34,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 26.0,
+    "volume_ratio": 1.2,
+    "roc_pct": 8.13,
+    "ema_stack": true,
+    "timestamp": "2026-12-18T18:38:13.525254+00:00",
+    "first_detected": "2026-12-18T18:38:13.525254+00:00",
+    "last_updated": "2026-12-18T18:38:13.525254+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "SHAZ",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 32.259998,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 19.7,
+    "volume_ratio": 1.51,
+    "roc_pct": 17.23,
+    "ema_stack": false,
+    "timestamp": "2026-12-18T18:38:12.233065+00:00",
+    "first_detected": "2026-12-18T18:38:12.233065+00:00",
+    "last_updated": "2026-12-18T18:38:12.233065+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "WDC",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 363.350006,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 18.1,
+    "volume_ratio": 1.46,
+    "roc_pct": 15.24,
+    "ema_stack": false,
+    "timestamp": "2026-12-18T18:38:10.644371+00:00",
+    "first_detected": "2026-12-18T18:38:10.644371+00:00",
+    "last_updated": "2026-12-18T18:38:10.644371+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ORCL",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 119.809998,
     "triggers": [
       "DONCHIAN_15"
     ],
     "adx": 18.8,
-    "volume_ratio": 0.45,
-    "roc_pct": -0.86,
-    "ema_stack": true,
-    "timestamp": "2026-12-17T16:16:25.517609+00:00",
-    "first_detected": "2026-12-17T16:16:25.517609+00:00",
-    "last_updated": "2026-12-17T16:16:25.517609+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "FXE",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 98.805099,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 41.1,
-    "volume_ratio": 1.13,
-    "roc_pct": -1.54,
-    "ema_stack": true,
-    "timestamp": "2026-12-17T16:16:24.968978+00:00",
-    "first_detected": "2026-12-17T16:16:24.968978+00:00",
-    "last_updated": "2026-12-17T16:16:24.968978+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "USAR",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 5.02,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 33.9,
-    "volume_ratio": 1.29,
-    "roc_pct": -45.21,
-    "ema_stack": true,
-    "timestamp": "2026-12-17T16:16:20.524360+00:00",
-    "first_detected": "2026-12-17T16:16:20.524360+00:00",
-    "last_updated": "2026-12-17T16:16:20.524360+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "LLY",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 1316.689941,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 21.0,
-    "volume_ratio": 1.06,
-    "roc_pct": -5.63,
+    "volume_ratio": 1.22,
+    "roc_pct": 11.44,
     "ema_stack": false,
-    "timestamp": "2026-12-17T16:16:19.808571+00:00",
-    "first_detected": "2026-12-17T16:16:19.808571+00:00",
-    "last_updated": "2026-12-17T16:16:19.808571+00:00"
+    "timestamp": "2026-12-18T18:38:09.625757+00:00",
+    "first_detected": "2026-12-18T18:38:09.625757+00:00",
+    "last_updated": "2026-12-18T18:38:09.625757+00:00"
   },
   {
     "type": "radar",
-    "ticker": "MSTR",
+    "ticker": "MRVL",
     "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 58.174999,
+    "direction": "UP",
+    "price": 174.639999,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 47.6,
-    "volume_ratio": 1.26,
-    "roc_pct": -36.13,
-    "ema_stack": true,
-    "timestamp": "2026-12-17T16:16:17.527350+00:00",
-    "first_detected": "2026-12-17T16:16:17.527350+00:00",
-    "last_updated": "2026-12-17T16:16:17.527350+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "COIN",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 91.789497,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 45.4,
-    "volume_ratio": 0.98,
-    "roc_pct": -19.92,
-    "ema_stack": true,
-    "timestamp": "2026-12-17T16:16:17.038534+00:00",
-    "first_detected": "2026-12-17T16:16:17.038534+00:00",
-    "last_updated": "2026-12-17T16:16:17.038534+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "AAPL",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 328.019989,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 18.3,
-    "volume_ratio": 1.32,
-    "roc_pct": -6.95,
+    "adx": 20.1,
+    "volume_ratio": 1.15,
+    "roc_pct": 9.44,
     "ema_stack": false,
-    "timestamp": "2026-12-17T16:16:15.040765+00:00",
-    "first_detected": "2026-12-17T16:16:15.040765+00:00",
-    "last_updated": "2026-12-17T16:16:15.040765+00:00"
+    "timestamp": "2026-12-18T18:38:08.802746+00:00",
+    "first_detected": "2026-12-18T18:38:08.802746+00:00",
+    "last_updated": "2026-12-18T18:38:08.802746+00:00"
   },
   {
     "type": "radar",
-    "ticker": "ONDOUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 0.1985,
+    "ticker": "MU",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 810.280029,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 40.2,
-    "volume_ratio": 1.11,
-    "roc_pct": -10.38,
+    "adx": 20.6,
+    "volume_ratio": 1.27,
+    "roc_pct": 12.97,
     "ema_stack": true,
-    "timestamp": "2026-12-16T22:53:38.395231+00:00",
-    "first_detected": "2026-12-15T07:18:30.486862+00:00",
-    "last_updated": "2026-12-16T22:53:38.395231+00:00"
+    "timestamp": "2026-12-18T18:38:08.000269+00:00",
+    "first_detected": "2026-12-18T18:38:08.000269+00:00",
+    "last_updated": "2026-12-18T18:38:08.000269+00:00"
   }
 ]
