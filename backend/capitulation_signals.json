@@ -6,14 +6,14 @@
     "asset_class": "CRIPTO",
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.03,
-    "entry_price": 0.05029,
-    "stop_loss": 0.046377,
+    "entry_price": 0.050305,
+    "stop_loss": 0.046361,
     "take_profit": 0.064928,
-    "rr_ratio": 3.74,
-    "position_size_qty": 255574.473852,
-    "poc": 0.045904,
-    "vah": 0.047659,
-    "val": 0.043964,
+    "rr_ratio": 3.71,
+    "position_size_qty": 253553.195706,
+    "poc": 0.046028,
+    "vah": 0.05017,
+    "val": 0.043906,
     "fvg_zone": [
       0.04097399860620499,
       0.04129699990153313
@@ -26,10 +26,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 45 zona(s) de confluencia SMC | R:R = 1:3.7 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.403040+00:00",
+    "analysis_summary": "Ca\u00edda de 3.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 42 zona(s) de confluencia SMC | R:R = 1:3.7 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:58.078215+00:00",
     "first_detected": "2026-12-14T09:21:57.007671+00:00",
-    "last_updated": "2026-12-19T07:28:12.403040+00:00"
+    "last_updated": "2026-12-19T13:51:58.078215+00:00"
   },
   {
     "type": "asymmetric",
@@ -38,14 +38,14 @@
     "asset_class": "CRIPTO",
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.029,
-    "entry_price": 0.02575,
-    "stop_loss": 0.02399,
-    "take_profit": 0.05398,
-    "rr_ratio": 16.04,
-    "position_size_qty": 568181.818182,
-    "poc": 0.02475,
-    "vah": 0.0256,
-    "val": 0.023454,
+    "entry_price": 0.02478,
+    "stop_loss": 0.024005,
+    "take_profit": 0.03018,
+    "rr_ratio": 6.97,
+    "position_size_qty": 1290322.580645,
+    "poc": 0.02474,
+    "vah": 0.025408,
+    "val": 0.02345,
     "fvg_zone": [
       0.0,
       0.0
@@ -58,10 +58,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.7,
-    "analysis_summary": "Ca\u00edda de 2.9% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 19 zona(s) de confluencia SMC | R:R = 1:16.0 (FVG_TARGET) | Confianza: 70%",
-    "timestamp": "2026-12-19T07:28:12.391405+00:00",
+    "analysis_summary": "Ca\u00edda de 2.9% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 14 zona(s) de confluencia SMC | R:R = 1:7.0 (FVG_TARGET) | Confianza: 70%",
+    "timestamp": "2026-12-19T13:51:58.064548+00:00",
     "first_detected": "2026-12-15T07:20:35.730753+00:00",
-    "last_updated": "2026-12-19T07:28:12.391405+00:00"
+    "last_updated": "2026-12-19T13:51:58.064548+00:00"
   },
   {
     "type": "asymmetric",
@@ -71,13 +71,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0279,
     "entry_price": 0.069,
-    "stop_loss": 0.066039,
+    "stop_loss": 0.066045,
     "take_profit": 0.123,
-    "rr_ratio": 18.24,
-    "position_size_qty": 337723.741979,
-    "poc": 0.067001,
-    "vah": 0.068492,
-    "val": 0.066078,
+    "rr_ratio": 18.27,
+    "position_size_qty": 338409.475465,
+    "poc": 0.06702,
+    "vah": 0.06828,
+    "val": 0.06636,
     "fvg_zone": [
       0.0685,
       0.0709
@@ -90,10 +90,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 16 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:18.2 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.349426+00:00",
+    "analysis_summary": "Ca\u00edda de 2.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 16 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:18.3 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:58.020192+00:00",
     "first_detected": "2026-12-12T12:08:30.533968+00:00",
-    "last_updated": "2026-12-19T07:28:12.349426+00:00"
+    "last_updated": "2026-12-19T13:51:58.020192+00:00"
   },
   {
     "type": "asymmetric",
@@ -103,13 +103,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0276,
     "entry_price": 0.1195,
-    "stop_loss": 0.111911,
+    "stop_loss": 0.112079,
     "take_profit": 0.159,
-    "rr_ratio": 5.2,
-    "position_size_qty": 131769.666623,
-    "poc": 0.100457,
-    "vah": 0.114698,
-    "val": 0.095306,
+    "rr_ratio": 5.32,
+    "position_size_qty": 134752.728743,
+    "poc": 0.10059,
+    "vah": 0.11578,
+    "val": 0.09532,
     "fvg_zone": [
       0.1024,
       0.1126
@@ -122,10 +122,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 41 zona(s) de confluencia SMC | R:R = 1:5.2 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.328642+00:00",
+    "analysis_summary": "Ca\u00edda de 2.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 41 zona(s) de confluencia SMC | R:R = 1:5.3 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:57.998104+00:00",
     "first_detected": "2026-12-15T07:20:35.612359+00:00",
-    "last_updated": "2026-12-19T07:28:12.328642+00:00"
+    "last_updated": "2026-12-19T13:51:57.998104+00:00"
   },
   {
     "type": "asymmetric",
@@ -155,9 +155,9 @@
     "fundamental_ok": true,
     "confidence_score": 0.8,
     "analysis_summary": "Ca\u00edda de 11.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 17 zona(s) de confluencia SMC | Precio bajo VAL (sobreventa) | R:R = 1:4.0 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.307428+00:00",
+    "timestamp": "2026-12-19T13:51:57.976153+00:00",
     "first_detected": "2026-12-03T17:03:02.027346+00:00",
-    "last_updated": "2026-12-19T07:28:12.307428+00:00"
+    "last_updated": "2026-12-19T13:51:57.976153+00:00"
   },
   {
     "type": "asymmetric",
@@ -166,14 +166,14 @@
     "asset_class": "CRIPTO",
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0356,
-    "entry_price": 690.1,
-    "stop_loss": 630.973214,
-    "take_profit": 1049.85,
-    "rr_ratio": 6.08,
-    "position_size_qty": 16.912808,
-    "poc": 629.9631,
-    "vah": 668.834,
-    "val": 601.1234,
+    "entry_price": 653.6,
+    "stop_loss": 631.607143,
+    "take_profit": 779.98,
+    "rr_ratio": 5.75,
+    "position_size_qty": 45.469309,
+    "poc": 629.7894,
+    "vah": 665.9788,
+    "val": 600.6044,
     "fvg_zone": [
       644.25,
       645.0
@@ -186,10 +186,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.6% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 20 zona(s) de confluencia SMC | R:R = 1:6.1 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.287234+00:00",
+    "analysis_summary": "Ca\u00edda de 3.6% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 23 zona(s) de confluencia SMC | R:R = 1:5.8 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:57.955212+00:00",
     "first_detected": "2026-12-16T15:05:31.998141+00:00",
-    "last_updated": "2026-12-19T07:28:12.287234+00:00"
+    "last_updated": "2026-12-19T13:51:57.955212+00:00"
   },
   {
     "type": "asymmetric",
@@ -199,13 +199,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0258,
     "entry_price": 59.58,
-    "stop_loss": 54.469643,
+    "stop_loss": 54.49125,
     "take_profit": 78.5,
-    "rr_ratio": 3.7,
-    "position_size_qty": 195.681045,
-    "poc": 55.4219,
-    "vah": 57.7252,
-    "val": 54.7532,
+    "rr_ratio": 3.72,
+    "position_size_qty": 196.511914,
+    "poc": 55.5077,
+    "vah": 57.7378,
+    "val": 54.6618,
     "fvg_zone": [
       58.14,
       58.94
@@ -218,10 +218,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.6% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 53 zona(s) de confluencia SMC | R:R = 1:3.7 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:12.263128+00:00",
+    "analysis_summary": "Ca\u00edda de 2.6% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 59 zona(s) de confluencia SMC | R:R = 1:3.7 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:57.931158+00:00",
     "first_detected": "2026-12-15T07:20:35.454459+00:00",
-    "last_updated": "2026-12-19T07:28:12.263128+00:00"
+    "last_updated": "2026-12-19T13:51:57.931158+00:00"
   },
   {
     "type": "asymmetric",
@@ -231,13 +231,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0229,
     "entry_price": 46803.94,
-    "stop_loss": 43704.065714,
+    "stop_loss": 43717.224464,
     "take_profit": 66132.01,
-    "rr_ratio": 6.24,
-    "position_size_qty": 0.322594,
-    "poc": 45201.824,
-    "vah": 45936.776,
-    "val": 43780.9168,
+    "rr_ratio": 6.26,
+    "position_size_qty": 0.323969,
+    "poc": 45141.63,
+    "vah": 45986.7,
+    "val": 43799.46,
     "fvg_zone": [
       0.0,
       0.0
@@ -250,10 +250,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.7,
-    "analysis_summary": "Ca\u00edda de 2.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 21 zona(s) de confluencia SMC | R:R = 1:6.2 (FVG_TARGET) | Confianza: 70%",
-    "timestamp": "2026-12-19T07:28:12.241027+00:00",
+    "analysis_summary": "Ca\u00edda de 2.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 21 zona(s) de confluencia SMC | R:R = 1:6.3 (FVG_TARGET) | Confianza: 70%",
+    "timestamp": "2026-12-19T13:51:57.907657+00:00",
     "first_detected": "2026-12-15T07:20:35.414512+00:00",
-    "last_updated": "2026-12-19T07:28:12.241027+00:00"
+    "last_updated": "2026-12-19T13:51:57.907657+00:00"
   },
   {
     "type": "asymmetric",
@@ -263,10 +263,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.1111,
     "entry_price": 91.614,
-    "stop_loss": 85.609982,
+    "stop_loss": 85.735893,
     "take_profit": 144.913132,
-    "rr_ratio": 8.88,
-    "position_size_qty": 166.55513,
+    "rr_ratio": 9.07,
+    "position_size_qty": 170.122796,
     "poc": 89.38631,
     "vah": 94.65064,
     "val": 85.23026,
@@ -282,10 +282,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 11.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 43 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:8.9 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:09.806282+00:00",
+    "analysis_summary": "Ca\u00edda de 11.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 43 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:9.1 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:55.325391+00:00",
     "first_detected": "2026-12-03T17:03:00.677237+00:00",
-    "last_updated": "2026-12-19T07:28:09.806282+00:00"
+    "last_updated": "2026-12-19T13:51:55.325391+00:00"
   },
   {
     "type": "asymmetric",
@@ -295,10 +295,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0479,
     "entry_price": 45.257,
-    "stop_loss": 42.605392,
+    "stop_loss": 42.629928,
     "take_profit": 55.52,
-    "rr_ratio": 3.87,
-    "position_size_qty": 377.129651,
+    "rr_ratio": 3.91,
+    "position_size_qty": 380.65192,
     "poc": 45.64062,
     "vah": 48.63936,
     "val": 41.8596,
@@ -315,9 +315,9 @@
     "fundamental_ok": true,
     "confidence_score": 0.8,
     "analysis_summary": "Ca\u00edda de 4.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 36 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.9 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:08.276972+00:00",
+    "timestamp": "2026-12-19T13:51:53.631313+00:00",
     "first_detected": "2026-12-13T20:55:27.330210+00:00",
-    "last_updated": "2026-12-19T07:28:08.276972+00:00"
+    "last_updated": "2026-12-19T13:51:53.631313+00:00"
   },
   {
     "type": "asymmetric",
@@ -327,10 +327,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0702,
     "entry_price": 132.720001,
-    "stop_loss": 127.046071,
+    "stop_loss": 127.144999,
     "take_profit": 152.369995,
-    "rr_ratio": 3.46,
-    "position_size_qty": 176.244677,
+    "rr_ratio": 3.52,
+    "position_size_qty": 179.372126,
     "poc": 128.9365,
     "vah": 134.1334,
     "val": 124.351,
@@ -346,10 +346,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 7.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 58 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.5 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:07.908589+00:00",
+    "analysis_summary": "Ca\u00edda de 7.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 53 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.5 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:53.120761+00:00",
     "first_detected": "2026-12-11T05:17:32.221704+00:00",
-    "last_updated": "2026-12-19T07:28:07.908589+00:00"
+    "last_updated": "2026-12-19T13:51:53.120761+00:00"
   },
   {
     "type": "asymmetric",
@@ -359,13 +359,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0376,
     "entry_price": 679.0,
-    "stop_loss": 672.24842,
+    "stop_loss": 672.820741,
     "take_profit": 719.974976,
-    "rr_ratio": 6.07,
-    "position_size_qty": 148.113479,
-    "poc": 577.5695,
-    "vah": 595.1888,
-    "val": 536.4578,
+    "rr_ratio": 6.63,
+    "position_size_qty": 161.831702,
+    "poc": 575.4174,
+    "vah": 592.296,
+    "val": 536.034,
     "fvg_zone": [
       636.510009765625,
       673.0900268554688
@@ -378,10 +378,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 38 zona(s) de confluencia SMC | R:R = 1:6.1 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:07.464995+00:00",
+    "analysis_summary": "Ca\u00edda de 3.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 34 zona(s) de confluencia SMC | R:R = 1:6.6 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:52.709555+00:00",
     "first_detected": "2026-12-18T18:39:45.718918+00:00",
-    "last_updated": "2026-12-19T07:28:07.464995+00:00"
+    "last_updated": "2026-12-19T13:51:52.709555+00:00"
   },
   {
     "type": "asymmetric",
@@ -391,10 +391,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0404,
     "entry_price": 5.1046,
-    "stop_loss": 4.742227,
+    "stop_loss": 4.746754,
     "take_profit": 6.757432,
-    "rr_ratio": 4.56,
-    "position_size_qty": 2759.587497,
+    "rr_ratio": 4.62,
+    "position_size_qty": 2794.498192,
     "poc": 6.757432,
     "vah": 8.4199,
     "val": 5.419348,
@@ -410,10 +410,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 4.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 46 zona(s) de confluencia SMC | Precio bajo VAL (sobreventa) | R:R = 1:4.6 (POC) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:05.276478+00:00",
+    "analysis_summary": "Ca\u00edda de 4.0% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 45 zona(s) de confluencia SMC | Precio bajo VAL (sobreventa) | R:R = 1:4.6 (POC) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:50.342803+00:00",
     "first_detected": "2026-12-03T17:02:52.946382+00:00",
-    "last_updated": "2026-12-19T07:28:05.276478+00:00"
+    "last_updated": "2026-12-19T13:51:50.342803+00:00"
   },
   {
     "type": "asymmetric",
@@ -423,12 +423,12 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0221,
     "entry_price": 72.546,
-    "stop_loss": 70.70718,
+    "stop_loss": 70.754109,
     "take_profit": 79.959999,
-    "rr_ratio": 4.03,
-    "position_size_qty": 543.82702,
+    "rr_ratio": 4.14,
+    "position_size_qty": 558.069659,
     "poc": 68.25126,
-    "vah": 72.20512,
+    "vah": 72.4778,
     "val": 66.20616,
     "fvg_zone": [
       64.9800033569336,
@@ -442,10 +442,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.2% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 70 zona(s) de confluencia SMC | R:R = 1:4.0 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:04.406921+00:00",
+    "analysis_summary": "Ca\u00edda de 2.2% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 70 zona(s) de confluencia SMC | R:R = 1:4.1 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:49.531936+00:00",
     "first_detected": "2026-12-03T17:02:51.937268+00:00",
-    "last_updated": "2026-12-19T07:28:04.406921+00:00"
+    "last_updated": "2026-12-19T13:51:49.531936+00:00"
   },
   {
     "type": "asymmetric",
@@ -455,13 +455,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0347,
     "entry_price": 190.0,
-    "stop_loss": 185.705534,
+    "stop_loss": 185.818391,
     "take_profit": 207.229996,
-    "rr_ratio": 4.01,
-    "position_size_qty": 232.857822,
+    "rr_ratio": 4.12,
+    "position_size_qty": 239.142397,
     "poc": 172.9384,
     "vah": 181.4112,
-    "val": 159.4816,
+    "val": 158.4848,
     "fvg_zone": [
       173.30999755859375,
       185.9199981689453
@@ -474,10 +474,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.5% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 49 zona(s) de confluencia SMC | R:R = 1:4.0 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:02.528722+00:00",
+    "analysis_summary": "Ca\u00edda de 3.5% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 40 zona(s) de confluencia SMC | R:R = 1:4.1 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:47.584814+00:00",
     "first_detected": "2026-12-18T18:39:41.293590+00:00",
-    "last_updated": "2026-12-19T07:28:02.528722+00:00"
+    "last_updated": "2026-12-19T13:51:47.584814+00:00"
   },
   {
     "type": "asymmetric",
@@ -487,10 +487,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0245,
     "entry_price": 352.54,
-    "stop_loss": 348.059829,
+    "stop_loss": 348.161079,
     "take_profit": 385.470001,
-    "rr_ratio": 7.35,
-    "position_size_qty": 223.205766,
+    "rr_ratio": 7.52,
+    "position_size_qty": 228.36676,
     "poc": 338.047,
     "vah": 352.2472,
     "val": 318.4372,
@@ -506,10 +506,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.5% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 56 zona(s) de confluencia SMC | R:R = 1:7.3 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:02.219033+00:00",
+    "analysis_summary": "Ca\u00edda de 2.5% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 52 zona(s) de confluencia SMC | R:R = 1:7.5 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:47.070827+00:00",
     "first_detected": "2026-12-18T18:39:40.917909+00:00",
-    "last_updated": "2026-12-19T07:28:02.219033+00:00"
+    "last_updated": "2026-12-19T13:51:47.070827+00:00"
   },
   {
     "type": "asymmetric",
@@ -519,10 +519,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0476,
     "entry_price": 58.069,
-    "stop_loss": 55.728767,
+    "stop_loss": 55.765035,
     "take_profit": 65.720001,
-    "rr_ratio": 3.27,
-    "position_size_qty": 427.307879,
+    "rr_ratio": 3.32,
+    "position_size_qty": 434.034371,
     "poc": 54.80848,
     "vah": 60.22376,
     "val": 53.88392,
@@ -538,10 +538,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 4.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 21 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.3 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:01.843554+00:00",
+    "analysis_summary": "Ca\u00edda de 4.8% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 16 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.3 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:46.510314+00:00",
     "first_detected": "2026-12-18T18:39:40.425280+00:00",
-    "last_updated": "2026-12-19T07:28:01.843554+00:00"
+    "last_updated": "2026-12-19T13:51:46.510314+00:00"
   },
   {
     "type": "asymmetric",
@@ -551,10 +551,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0314,
     "entry_price": 498.85,
-    "stop_loss": 490.679832,
+    "stop_loss": 490.975547,
     "take_profit": 568.619995,
-    "rr_ratio": 8.54,
-    "position_size_qty": 122.396504,
+    "rr_ratio": 8.86,
+    "position_size_qty": 126.992948,
     "poc": 427.8821,
     "vah": 455.535,
     "val": 409.8476,
@@ -570,10 +570,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 31 zona(s) de confluencia SMC | R:R = 1:8.5 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:01.389326+00:00",
+    "analysis_summary": "Ca\u00edda de 3.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 28 zona(s) de confluencia SMC | R:R = 1:8.9 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:46.086321+00:00",
     "first_detected": "2026-12-18T18:39:40.116494+00:00",
-    "last_updated": "2026-12-19T07:28:01.389326+00:00"
+    "last_updated": "2026-12-19T13:51:46.086321+00:00"
   },
   {
     "type": "asymmetric",
@@ -583,13 +583,13 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0409,
     "entry_price": 177.07,
-    "stop_loss": 169.246073,
+    "stop_loss": 169.35768,
     "take_profit": 207.610001,
-    "rr_ratio": 3.9,
-    "position_size_qty": 127.813053,
+    "rr_ratio": 3.96,
+    "position_size_qty": 129.66267,
     "poc": 150.4308,
     "vah": 154.8044,
-    "val": 142.0812,
+    "val": 142.8764,
     "fvg_zone": [
       161.13999938964844,
       169.47000122070312
@@ -602,10 +602,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 4.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 24 zona(s) de confluencia SMC | R:R = 1:3.9 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:00.892870+00:00",
+    "analysis_summary": "Ca\u00edda de 4.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 20 zona(s) de confluencia SMC | R:R = 1:4.0 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:45.729520+00:00",
     "first_detected": "2026-12-18T18:39:39.814934+00:00",
-    "last_updated": "2026-12-19T07:28:00.892870+00:00"
+    "last_updated": "2026-12-19T13:51:45.729520+00:00"
   },
   {
     "type": "asymmetric",
@@ -615,12 +615,12 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0614,
     "entry_price": 59.402,
-    "stop_loss": 54.984856,
+    "stop_loss": 55.041445,
     "take_profit": 75.400002,
-    "rr_ratio": 3.62,
-    "position_size_qty": 226.390627,
+    "rr_ratio": 3.67,
+    "position_size_qty": 229.328606,
     "poc": 64.3191,
-    "vah": 71.91816,
+    "vah": 71.19444,
     "val": 55.2726,
     "fvg_zone": [
       66.08999633789062,
@@ -634,10 +634,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 6.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 38 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.6 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:28:00.467867+00:00",
+    "analysis_summary": "Ca\u00edda de 6.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 38 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:3.7 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:45.410177+00:00",
     "first_detected": "2026-12-03T17:02:44.936895+00:00",
-    "last_updated": "2026-12-19T07:28:00.467867+00:00"
+    "last_updated": "2026-12-19T13:51:45.410177+00:00"
   },
   {
     "type": "asymmetric",
@@ -647,12 +647,12 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0328,
     "entry_price": 94.216,
-    "stop_loss": 89.627375,
+    "stop_loss": 89.67941,
     "take_profit": 115.699997,
-    "rr_ratio": 4.68,
-    "position_size_qty": 217.930208,
+    "rr_ratio": 4.74,
+    "position_size_qty": 220.429882,
     "poc": 91.14697,
-    "vah": 99.73108,
+    "vah": 99.09522,
     "val": 82.56286,
     "fvg_zone": [
       89.31999969482422,
@@ -667,9 +667,9 @@
     "fundamental_ok": true,
     "confidence_score": 0.8,
     "analysis_summary": "Ca\u00edda de 3.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 41 zona(s) de confluencia SMC | Precio dentro del Value Area | R:R = 1:4.7 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:27:59.971678+00:00",
+    "timestamp": "2026-12-19T13:51:44.990325+00:00",
     "first_detected": "2026-12-03T17:02:44.435921+00:00",
-    "last_updated": "2026-12-19T07:27:59.971678+00:00"
+    "last_updated": "2026-12-19T13:51:44.990325+00:00"
   },
   {
     "type": "asymmetric",
@@ -678,14 +678,14 @@
     "asset_class": "ACCIONES",
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.111,
-    "entry_price": 800.55,
-    "stop_loss": 763.078398,
+    "entry_price": 806.23,
+    "stop_loss": 763.851612,
     "take_profit": 949.419983,
-    "rr_ratio": 3.97,
-    "position_size_qty": 26.686876,
-    "poc": 730.0824,
-    "vah": 797.712,
-    "val": 684.2688,
+    "rr_ratio": 3.38,
+    "position_size_qty": 23.596933,
+    "poc": 731.6745,
+    "vah": 798.495,
+    "val": 686.409,
     "fvg_zone": [
       688.5599975585938,
       705.0
@@ -698,10 +698,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 11.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 20 zona(s) de confluencia SMC | R:R = 1:4.0 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:27:59.615794+00:00",
+    "analysis_summary": "Ca\u00edda de 11.1% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 20 zona(s) de confluencia SMC | R:R = 1:3.4 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:44.580852+00:00",
     "first_detected": "2026-12-18T18:39:38.411069+00:00",
-    "last_updated": "2026-12-19T07:27:59.615794+00:00"
+    "last_updated": "2026-12-19T13:51:44.580852+00:00"
   },
   {
     "type": "asymmetric",
@@ -711,10 +711,10 @@
     "verdict": "APTO_COMPRA_ASIMETRICA",
     "drop_pct": -0.0232,
     "entry_price": 140.77,
-    "stop_loss": 134.376793,
+    "stop_loss": 134.463579,
     "take_profit": 170.0,
-    "rr_ratio": 4.57,
-    "position_size_qty": 156.416021,
+    "rr_ratio": 4.63,
+    "position_size_qty": 158.568545,
     "poc": 130.5891,
     "vah": 139.7472,
     "val": 119.6866,
@@ -730,10 +730,10 @@
     "is_idiosyncratic": true,
     "fundamental_ok": true,
     "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 2.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 47 zona(s) de confluencia SMC | R:R = 1:4.6 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-19T07:27:59.166797+00:00",
+    "analysis_summary": "Ca\u00edda de 2.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 44 zona(s) de confluencia SMC | R:R = 1:4.6 (FVG_TARGET) | Confianza: 80%",
+    "timestamp": "2026-12-19T13:51:44.150939+00:00",
     "first_detected": "2026-12-18T18:39:37.964330+00:00",
-    "last_updated": "2026-12-19T07:27:59.166797+00:00"
+    "last_updated": "2026-12-19T13:51:44.150939+00:00"
   },
   {
     "type": "asymmetric",
@@ -766,37 +766,5 @@
     "timestamp": "2026-12-19T01:54:32.697259+00:00",
     "first_detected": "2026-12-17T20:57:54.074414+00:00",
     "last_updated": "2026-12-19T01:54:32.697259+00:00"
-  },
-  {
-    "type": "asymmetric",
-    "ticker": "SPCX",
-    "market": "US_EQUITIES",
-    "asset_class": "INDICES",
-    "verdict": "APTO_COMPRA_ASIMETRICA",
-    "drop_pct": -0.033,
-    "entry_price": 148.57,
-    "stop_loss": 144.15268,
-    "take_profit": 167.600006,
-    "rr_ratio": 4.31,
-    "position_size_qty": 226.381607,
-    "poc": 138.997,
-    "vah": 141.4144,
-    "val": 129.0588,
-    "fvg_zone": [
-      143.2899932861328,
-      143.7899932861328
-    ],
-    "ob_zone": [
-      126.87999725341797,
-      132.72000122070312
-    ],
-    "msb_type": "bearish_reversal",
-    "is_idiosyncratic": true,
-    "fundamental_ok": true,
-    "confidence_score": 0.8,
-    "analysis_summary": "Ca\u00edda de 3.3% (idiosincr\u00e1tica) | Entrada: CONFLUENCE | 25 zona(s) de confluencia SMC | R:R = 1:4.3 (FVG_TARGET) | Confianza: 80%",
-    "timestamp": "2026-12-18T13:39:41.160582+00:00",
-    "first_detected": "2026-12-16T22:54:56.007060+00:00",
-    "last_updated": "2026-12-18T13:39:41.160582+00:00"
   }
 ]
