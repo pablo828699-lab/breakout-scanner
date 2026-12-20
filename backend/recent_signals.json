@@ -4,7 +4,7 @@
     "ticker": "ENAUSDT",
     "market": "CRYPTO",
     "direction": "UP",
-    "price": 0.1322,
+    "price": 0.1257,
     "triggers": [
       "DONCHIAN_15"
     ],
@@ -12,8 +12,8 @@
     "volume_ratio": 1.15,
     "roc_pct": 33.03,
     "ema_stack": false,
-    "timestamp": "2026-12-20T00:27:17.246334+00:00",
+    "timestamp": "2026-12-20T16:48:54.664725+00:00",
     "first_detected": "2026-12-20T00:27:17.246334+00:00",
-    "last_updated": "2026-12-20T00:27:17.246334+00:00"
+    "last_updated": "2026-12-20T16:48:54.664725+00:00"
   }
 ]
