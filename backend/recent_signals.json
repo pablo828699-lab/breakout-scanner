@@ -1,104 +1,19 @@
 [
   {
     "type": "radar",
-    "ticker": "BB",
-    "market": "US_EQUITIES",
+    "ticker": "ENAUSDT",
+    "market": "CRYPTO",
     "direction": "UP",
-    "price": 12.34,
+    "price": 0.1322,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 26.0,
-    "volume_ratio": 1.2,
-    "roc_pct": 8.13,
-    "ema_stack": true,
-    "timestamp": "2026-12-18T18:38:13.525254+00:00",
-    "first_detected": "2026-12-18T18:38:13.525254+00:00",
-    "last_updated": "2026-12-18T18:38:13.525254+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "SHAZ",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 32.259998,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 19.7,
-    "volume_ratio": 1.51,
-    "roc_pct": 17.23,
-    "ema_stack": false,
-    "timestamp": "2026-12-18T18:38:12.233065+00:00",
-    "first_detected": "2026-12-18T18:38:12.233065+00:00",
-    "last_updated": "2026-12-18T18:38:12.233065+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "WDC",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 363.350006,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 18.1,
-    "volume_ratio": 1.46,
-    "roc_pct": 15.24,
-    "ema_stack": false,
-    "timestamp": "2026-12-18T18:38:10.644371+00:00",
-    "first_detected": "2026-12-18T18:38:10.644371+00:00",
-    "last_updated": "2026-12-18T18:38:10.644371+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ORCL",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 119.809998,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 18.8,
-    "volume_ratio": 1.22,
-    "roc_pct": 11.44,
-    "ema_stack": false,
-    "timestamp": "2026-12-18T18:38:09.625757+00:00",
-    "first_detected": "2026-12-18T18:38:09.625757+00:00",
-    "last_updated": "2026-12-18T18:38:09.625757+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "MRVL",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 174.639999,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 20.1,
+    "adx": 25.9,
     "volume_ratio": 1.15,
-    "roc_pct": 9.44,
+    "roc_pct": 33.03,
     "ema_stack": false,
-    "timestamp": "2026-12-18T18:38:08.802746+00:00",
-    "first_detected": "2026-12-18T18:38:08.802746+00:00",
-    "last_updated": "2026-12-18T18:38:08.802746+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "MU",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 810.280029,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 20.6,
-    "volume_ratio": 1.27,
-    "roc_pct": 12.97,
-    "ema_stack": true,
-    "timestamp": "2026-12-18T18:38:08.000269+00:00",
-    "first_detected": "2026-12-18T18:38:08.000269+00:00",
-    "last_updated": "2026-12-18T18:38:08.000269+00:00"
+    "timestamp": "2026-12-20T00:27:17.246334+00:00",
+    "first_detected": "2026-12-20T00:27:17.246334+00:00",
+    "last_updated": "2026-12-20T00:27:17.246334+00:00"
   }
 ]
