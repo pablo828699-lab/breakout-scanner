@@ -1,6 +1,24 @@
 [
   {
     "type": "radar",
+    "ticker": "ONDOUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.1861,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 38.3,
+    "volume_ratio": 4.16,
+    "roc_pct": -14.8,
+    "ema_stack": true,
+    "timestamp": "2026-12-21T00:11:21.951591+00:00",
+    "first_detected": "2026-12-21T00:11:21.951591+00:00",
+    "last_updated": "2026-12-21T00:11:21.951591+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "ENAUSDT",
     "market": "CRYPTO",
     "direction": "UP",
