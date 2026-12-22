@@ -4,7 +4,7 @@
     "ticker": "ACEUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 0.0614,
+    "price": 0.062,
     "triggers": [
       "DONCHIAN_15"
     ],
@@ -12,16 +12,16 @@
     "volume_ratio": 0.31,
     "roc_pct": -17.78,
     "ema_stack": true,
-    "timestamp": "2026-12-22T05:31:33.027279+00:00",
+    "timestamp": "2026-12-22T20:12:25.569108+00:00",
     "first_detected": "2026-12-22T05:31:33.027279+00:00",
-    "last_updated": "2026-12-22T05:31:33.027279+00:00"
+    "last_updated": "2026-12-22T20:12:25.569108+00:00"
   },
   {
     "type": "radar",
     "ticker": "ONDOUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 0.1516,
+    "price": 0.1565,
     "triggers": [
       "DONCHIAN_15",
       "IMPULSE"
@@ -30,77 +30,76 @@
     "volume_ratio": 5.8,
     "roc_pct": -31.98,
     "ema_stack": true,
-    "timestamp": "2026-12-22T05:31:31.487430+00:00",
+    "timestamp": "2026-12-22T20:12:24.558296+00:00",
     "first_detected": "2026-12-21T00:11:21.951591+00:00",
-    "last_updated": "2026-12-22T05:31:31.487430+00:00"
+    "last_updated": "2026-12-22T20:12:24.558296+00:00"
   },
   {
     "type": "radar",
-    "ticker": "BB",
+    "ticker": "PLTR",
     "market": "US_EQUITIES",
     "direction": "UP",
-    "price": 12.975,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 28.5,
-    "volume_ratio": 5.01,
-    "roc_pct": 18.66,
-    "ema_stack": true,
-    "timestamp": "2026-12-21T16:37:28.586735+00:00",
-    "first_detected": "2026-12-21T16:37:28.586735+00:00",
-    "last_updated": "2026-12-21T16:37:28.586735+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "LLY",
-    "market": "US_EQUITIES",
-    "direction": "DOWN",
-    "price": 1307.560059,
+    "price": 204.169998,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 21.8,
-    "volume_ratio": 1.89,
-    "roc_pct": -7.66,
-    "ema_stack": false,
-    "timestamp": "2026-12-21T16:37:26.545506+00:00",
-    "first_detected": "2026-12-21T16:37:26.545506+00:00",
-    "last_updated": "2026-12-21T16:37:26.545506+00:00"
+    "adx": 18.2,
+    "volume_ratio": 1.01,
+    "roc_pct": 16.6,
+    "ema_stack": true,
+    "timestamp": "2026-12-22T20:12:15.095739+00:00",
+    "first_detected": "2026-12-22T20:12:15.095739+00:00",
+    "last_updated": "2026-12-22T20:12:15.095739+00:00"
   },
   {
     "type": "radar",
     "ticker": "ARM",
     "market": "US_EQUITIES",
     "direction": "UP",
-    "price": 193.050003,
+    "price": 186.964996,
     "triggers": [
       "DONCHIAN_15"
     ],
     "adx": 21.0,
-    "volume_ratio": 1.15,
-    "roc_pct": 20.98,
+    "volume_ratio": 0.7,
+    "roc_pct": 28.18,
     "ema_stack": false,
-    "timestamp": "2026-12-21T16:37:25.276110+00:00",
-    "first_detected": "2026-12-21T16:37:25.276110+00:00",
-    "last_updated": "2026-12-21T16:37:25.276110+00:00"
+    "timestamp": "2026-12-22T20:12:13.953114+00:00",
+    "first_detected": "2026-12-22T20:12:13.953114+00:00",
+    "last_updated": "2026-12-22T20:12:13.953114+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "AVGO",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 387.804993,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 19.2,
+    "volume_ratio": 0.76,
+    "roc_pct": 28.87,
+    "ema_stack": false,
+    "timestamp": "2026-12-22T20:12:13.067643+00:00",
+    "first_detected": "2026-12-22T20:12:13.067643+00:00",
+    "last_updated": "2026-12-22T20:12:13.067643+00:00"
   },
   {
     "type": "radar",
     "ticker": "META",
     "market": "US_EQUITIES",
     "direction": "UP",
-    "price": 730.307495,
+    "price": 732.309998,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 18.6,
-    "volume_ratio": 1.25,
-    "roc_pct": 13.87,
+    "adx": 20.3,
+    "volume_ratio": 0.89,
+    "roc_pct": 11.05,
     "ema_stack": true,
-    "timestamp": "2026-12-21T16:37:23.190736+00:00",
-    "first_detected": "2026-12-21T16:37:23.190736+00:00",
-    "last_updated": "2026-12-21T16:37:23.190736+00:00"
+    "timestamp": "2026-12-22T20:12:11.175142+00:00",
+    "first_detected": "2026-12-22T20:12:11.175142+00:00",
+    "last_updated": "2026-12-22T20:12:11.175142+00:00"
   }
 ]
