@@ -1,6 +1,74 @@
 [
   {
     "type": "radar",
+    "ticker": "PLTR",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 205.563797,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 18.2,
+    "volume_ratio": 1.01,
+    "roc_pct": 16.6,
+    "ema_stack": true,
+    "timestamp": "2026-12-23T15:29:40.545419+00:00",
+    "first_detected": "2026-12-22T20:12:15.095739+00:00",
+    "last_updated": "2026-12-23T15:29:40.545419+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ARM",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 184.494995,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 21.0,
+    "volume_ratio": 0.7,
+    "roc_pct": 28.18,
+    "ema_stack": false,
+    "timestamp": "2026-12-23T15:29:38.964394+00:00",
+    "first_detected": "2026-12-22T20:12:13.953114+00:00",
+    "last_updated": "2026-12-23T15:29:38.964394+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "AVGO",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 395.845001,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 19.2,
+    "volume_ratio": 0.76,
+    "roc_pct": 28.87,
+    "ema_stack": false,
+    "timestamp": "2026-12-23T15:29:37.783863+00:00",
+    "first_detected": "2026-12-22T20:12:13.067643+00:00",
+    "last_updated": "2026-12-23T15:29:37.783863+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "META",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 727.330017,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 20.3,
+    "volume_ratio": 0.89,
+    "roc_pct": 11.05,
+    "ema_stack": true,
+    "timestamp": "2026-12-23T15:29:35.302317+00:00",
+    "first_detected": "2026-12-22T20:12:11.175142+00:00",
+    "last_updated": "2026-12-23T15:29:35.302317+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "ACEUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
@@ -33,73 +101,5 @@
     "timestamp": "2026-12-22T20:12:24.558296+00:00",
     "first_detected": "2026-12-21T00:11:21.951591+00:00",
     "last_updated": "2026-12-22T20:12:24.558296+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "PLTR",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 204.169998,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 18.2,
-    "volume_ratio": 1.01,
-    "roc_pct": 16.6,
-    "ema_stack": true,
-    "timestamp": "2026-12-22T20:12:15.095739+00:00",
-    "first_detected": "2026-12-22T20:12:15.095739+00:00",
-    "last_updated": "2026-12-22T20:12:15.095739+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ARM",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 186.964996,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 21.0,
-    "volume_ratio": 0.7,
-    "roc_pct": 28.18,
-    "ema_stack": false,
-    "timestamp": "2026-12-22T20:12:13.953114+00:00",
-    "first_detected": "2026-12-22T20:12:13.953114+00:00",
-    "last_updated": "2026-12-22T20:12:13.953114+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "AVGO",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 387.804993,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 19.2,
-    "volume_ratio": 0.76,
-    "roc_pct": 28.87,
-    "ema_stack": false,
-    "timestamp": "2026-12-22T20:12:13.067643+00:00",
-    "first_detected": "2026-12-22T20:12:13.067643+00:00",
-    "last_updated": "2026-12-22T20:12:13.067643+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "META",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 732.309998,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 20.3,
-    "volume_ratio": 0.89,
-    "roc_pct": 11.05,
-    "ema_stack": true,
-    "timestamp": "2026-12-22T20:12:11.175142+00:00",
-    "first_detected": "2026-12-22T20:12:11.175142+00:00",
-    "last_updated": "2026-12-22T20:12:11.175142+00:00"
   }
 ]
