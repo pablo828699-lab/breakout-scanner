@@ -1,6 +1,24 @@
 [
   {
     "type": "radar",
+    "ticker": "PUMPUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 0.003237,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 19.3,
+    "volume_ratio": 1.85,
+    "roc_pct": 37.4,
+    "ema_stack": false,
+    "timestamp": "2026-12-25T02:09:26.300361+00:00",
+    "first_detected": "2026-12-25T02:09:26.300361+00:00",
+    "last_updated": "2026-12-25T02:09:26.300361+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "NFLX",
     "market": "US_EQUITIES",
     "direction": "UP",
