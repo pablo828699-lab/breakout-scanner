@@ -4,7 +4,7 @@
     "ticker": "PUMPUSDT",
     "market": "CRYPTO",
     "direction": "UP",
-    "price": 0.003237,
+    "price": 0.003085,
     "triggers": [
       "DONCHIAN_15",
       "IMPULSE"
@@ -13,16 +13,16 @@
     "volume_ratio": 1.85,
     "roc_pct": 37.4,
     "ema_stack": false,
-    "timestamp": "2026-12-25T02:09:26.300361+00:00",
+    "timestamp": "2026-12-25T17:03:02.492910+00:00",
     "first_detected": "2026-12-25T02:09:26.300361+00:00",
-    "last_updated": "2026-12-25T02:09:26.300361+00:00"
+    "last_updated": "2026-12-25T17:03:02.492910+00:00"
   },
   {
     "type": "radar",
     "ticker": "NFLX",
     "market": "US_EQUITIES",
     "direction": "UP",
-    "price": 65.644997,
+    "price": 65.589996,
     "triggers": [
       "DONCHIAN_15"
     ],
@@ -30,8 +30,8 @@
     "volume_ratio": 0.84,
     "roc_pct": 8.02,
     "ema_stack": false,
-    "timestamp": "2026-12-24T17:00:19.263151+00:00",
-    "first_detected": "2026-12-24T17:00:19.263151+00:00",
-    "last_updated": "2026-12-24T17:00:19.263151+00:00"
+    "timestamp": "2026-12-25T17:02:49.381243+00:00",
+    "first_detected": "2026-12-25T17:02:49.381243+00:00",
+    "last_updated": "2026-12-25T17:02:49.381243+00:00"
   }
 ]
