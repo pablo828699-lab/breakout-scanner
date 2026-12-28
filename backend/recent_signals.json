@@ -4,34 +4,34 @@
     "ticker": "PUMPUSDT",
     "market": "CRYPTO",
     "direction": "UP",
-    "price": 0.003085,
+    "price": 0.003254,
     "triggers": [
       "DONCHIAN_15",
       "IMPULSE"
     ],
-    "adx": 19.3,
-    "volume_ratio": 1.85,
-    "roc_pct": 37.4,
+    "adx": 20.5,
+    "volume_ratio": 1.43,
+    "roc_pct": 32.46,
     "ema_stack": false,
-    "timestamp": "2026-12-25T17:03:02.492910+00:00",
-    "first_detected": "2026-12-25T02:09:26.300361+00:00",
-    "last_updated": "2026-12-25T17:03:02.492910+00:00"
+    "timestamp": "2026-12-28T01:56:24.981499+00:00",
+    "first_detected": "2026-12-28T01:56:24.981499+00:00",
+    "last_updated": "2026-12-28T01:56:24.981499+00:00"
   },
   {
     "type": "radar",
-    "ticker": "NFLX",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 65.589996,
+    "ticker": "ACEUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.06,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 20.7,
-    "volume_ratio": 0.84,
-    "roc_pct": 8.02,
-    "ema_stack": false,
-    "timestamp": "2026-12-25T17:02:49.381243+00:00",
-    "first_detected": "2026-12-25T17:02:49.381243+00:00",
-    "last_updated": "2026-12-25T17:02:49.381243+00:00"
+    "adx": 21.1,
+    "volume_ratio": 0.91,
+    "roc_pct": -12.04,
+    "ema_stack": true,
+    "timestamp": "2026-12-28T01:56:23.114963+00:00",
+    "first_detected": "2026-12-28T01:56:23.114963+00:00",
+    "last_updated": "2026-12-28T01:56:23.114963+00:00"
   }
 ]
