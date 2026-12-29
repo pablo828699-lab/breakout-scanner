@@ -4,35 +4,34 @@
     "ticker": "PUMPUSDT",
     "market": "CRYPTO",
     "direction": "UP",
-    "price": 0.003294,
+    "price": 0.003493,
     "triggers": [
-      "DONCHIAN_15",
       "IMPULSE"
     ],
-    "adx": 20.5,
-    "volume_ratio": 1.43,
-    "roc_pct": 32.46,
+    "adx": 21.0,
+    "volume_ratio": 2.01,
+    "roc_pct": 27.36,
     "ema_stack": false,
-    "timestamp": "2026-12-28T20:37:23.016899+00:00",
+    "timestamp": "2026-12-29T11:59:21.177187+00:00",
     "first_detected": "2026-12-28T01:56:24.981499+00:00",
-    "last_updated": "2026-12-28T20:37:23.016899+00:00"
+    "last_updated": "2026-12-29T11:59:21.177187+00:00"
   },
   {
     "type": "radar",
     "ticker": "ACEUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
-    "price": 0.0576,
+    "price": 0.0581,
     "triggers": [
       "DONCHIAN_15"
     ],
-    "adx": 21.1,
-    "volume_ratio": 0.91,
-    "roc_pct": -12.04,
+    "adx": 21.9,
+    "volume_ratio": 1.16,
+    "roc_pct": -12.76,
     "ema_stack": true,
-    "timestamp": "2026-12-28T20:37:21.560934+00:00",
+    "timestamp": "2026-12-29T11:59:19.687166+00:00",
     "first_detected": "2026-12-28T01:56:23.114963+00:00",
-    "last_updated": "2026-12-28T20:37:21.560934+00:00"
+    "last_updated": "2026-12-29T11:59:19.687166+00:00"
   },
   {
     "type": "radar",
