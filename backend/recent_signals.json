@@ -1,6 +1,40 @@
 [
   {
     "type": "radar",
+    "ticker": "FXY",
+    "market": "US_EQUITIES",
+    "direction": "DOWN",
+    "price": 56.259998,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 24.1,
+    "volume_ratio": 0.68,
+    "roc_pct": -0.85,
+    "ema_stack": true,
+    "timestamp": "2026-12-29T19:47:45.310500+00:00",
+    "first_detected": "2026-12-29T19:47:45.310500+00:00",
+    "last_updated": "2026-12-29T19:47:45.310500+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "AVGO",
+    "market": "US_EQUITIES",
+    "direction": "UP",
+    "price": 398.76001,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 22.6,
+    "volume_ratio": 0.47,
+    "roc_pct": 15.2,
+    "ema_stack": false,
+    "timestamp": "2026-12-29T19:47:40.148486+00:00",
+    "first_detected": "2026-12-29T19:47:40.148486+00:00",
+    "last_updated": "2026-12-29T19:47:40.148486+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "PUMPUSDT",
     "market": "CRYPTO",
     "direction": "UP",
