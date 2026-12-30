@@ -1,6 +1,41 @@
 [
   {
     "type": "radar",
+    "ticker": "PAXGUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 3519.15,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 31.0,
+    "volume_ratio": 1.35,
+    "roc_pct": -3.07,
+    "ema_stack": true,
+    "timestamp": "2026-12-30T01:10:57.394945+00:00",
+    "first_detected": "2026-12-30T01:10:57.394945+00:00",
+    "last_updated": "2026-12-30T01:10:57.394945+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ZECUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 869.0,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 21.1,
+    "volume_ratio": 1.21,
+    "roc_pct": 27.12,
+    "ema_stack": false,
+    "timestamp": "2026-12-30T01:10:55.216711+00:00",
+    "first_detected": "2026-12-30T01:10:55.216711+00:00",
+    "last_updated": "2026-12-30T01:10:55.216711+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "FXY",
     "market": "US_EQUITIES",
     "direction": "DOWN",
@@ -66,22 +101,5 @@
     "timestamp": "2026-12-29T11:59:19.687166+00:00",
     "first_detected": "2026-12-28T01:56:23.114963+00:00",
     "last_updated": "2026-12-29T11:59:19.687166+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "NFLX",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 64.654999,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 22.1,
-    "volume_ratio": 0.45,
-    "roc_pct": 9.33,
-    "ema_stack": false,
-    "timestamp": "2026-12-28T20:37:13.731533+00:00",
-    "first_detected": "2026-12-28T20:37:13.731533+00:00",
-    "last_updated": "2026-12-28T20:37:13.731533+00:00"
   }
 ]
