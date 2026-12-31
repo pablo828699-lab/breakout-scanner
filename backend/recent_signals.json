@@ -1,6 +1,24 @@
 [
   {
     "type": "radar",
+    "ticker": "UNIUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 5.014,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 22.5,
+    "volume_ratio": 1.33,
+    "roc_pct": 11.4,
+    "ema_stack": false,
+    "timestamp": "2026-12-31T03:24:15.285432+00:00",
+    "first_detected": "2026-12-31T03:24:15.285432+00:00",
+    "last_updated": "2026-12-31T03:24:15.285432+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "PAXGUSDT",
     "market": "CRYPTO",
     "direction": "DOWN",
@@ -101,22 +119,5 @@
     "timestamp": "2026-12-30T16:52:02.348217+00:00",
     "first_detected": "2026-12-30T16:52:02.348217+00:00",
     "last_updated": "2026-12-30T16:52:02.348217+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "AVGO",
-    "market": "US_EQUITIES",
-    "direction": "UP",
-    "price": 398.76001,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 22.6,
-    "volume_ratio": 0.47,
-    "roc_pct": 15.2,
-    "ema_stack": false,
-    "timestamp": "2026-12-29T19:47:40.148486+00:00",
-    "first_detected": "2026-12-29T19:47:40.148486+00:00",
-    "last_updated": "2026-12-29T19:47:40.148486+00:00"
   }
 ]
