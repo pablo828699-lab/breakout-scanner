@@ -1,6 +1,41 @@
 [
   {
     "type": "radar",
+    "ticker": "PAXGUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 3541.6,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 32.0,
+    "volume_ratio": 1.57,
+    "roc_pct": -3.86,
+    "ema_stack": true,
+    "timestamp": "2026-12-31T11:55:15.543344+00:00",
+    "first_detected": "2026-12-30T01:10:57.394945+00:00",
+    "last_updated": "2026-12-31T11:55:15.543344+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ZECUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 1055.2,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 22.5,
+    "volume_ratio": 1.64,
+    "roc_pct": 45.86,
+    "ema_stack": true,
+    "timestamp": "2026-12-31T11:55:13.435339+00:00",
+    "first_detected": "2026-12-30T01:10:55.216711+00:00",
+    "last_updated": "2026-12-31T11:55:13.435339+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "UNIUSDT",
     "market": "CRYPTO",
     "direction": "UP",
@@ -16,41 +51,6 @@
     "timestamp": "2026-12-31T03:24:15.285432+00:00",
     "first_detected": "2026-12-31T03:24:15.285432+00:00",
     "last_updated": "2026-12-31T03:24:15.285432+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "PAXGUSDT",
-    "market": "CRYPTO",
-    "direction": "DOWN",
-    "price": 3510.59,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 31.0,
-    "volume_ratio": 1.35,
-    "roc_pct": -3.07,
-    "ema_stack": true,
-    "timestamp": "2026-12-30T16:52:15.672514+00:00",
-    "first_detected": "2026-12-30T01:10:57.394945+00:00",
-    "last_updated": "2026-12-30T16:52:15.672514+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ZECUSDT",
-    "market": "CRYPTO",
-    "direction": "UP",
-    "price": 946.4,
-    "triggers": [
-      "DONCHIAN_15"
-    ],
-    "adx": 21.1,
-    "volume_ratio": 1.21,
-    "roc_pct": 27.12,
-    "ema_stack": false,
-    "timestamp": "2026-12-30T16:52:13.201989+00:00",
-    "first_detected": "2026-12-30T01:10:55.216711+00:00",
-    "last_updated": "2026-12-30T16:52:13.201989+00:00"
   },
   {
     "type": "radar",
