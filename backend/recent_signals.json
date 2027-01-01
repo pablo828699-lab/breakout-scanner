@@ -1,6 +1,59 @@
 [
   {
     "type": "radar",
+    "ticker": "PUMPUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 0.003642,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 23.4,
+    "volume_ratio": 1.66,
+    "roc_pct": 41.77,
+    "ema_stack": false,
+    "timestamp": "2027-01-01T01:11:14.563270+00:00",
+    "first_detected": "2027-01-01T01:11:14.563270+00:00",
+    "last_updated": "2027-01-01T01:11:14.563270+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ONDOUSDT",
+    "market": "CRYPTO",
+    "direction": "DOWN",
+    "price": 0.137,
+    "triggers": [
+      "DONCHIAN_15"
+    ],
+    "adx": 48.6,
+    "volume_ratio": 1.09,
+    "roc_pct": -9.0,
+    "ema_stack": true,
+    "timestamp": "2027-01-01T01:11:12.537005+00:00",
+    "first_detected": "2027-01-01T01:11:12.537005+00:00",
+    "last_updated": "2027-01-01T01:11:12.537005+00:00"
+  },
+  {
+    "type": "radar",
+    "ticker": "ZECUSDT",
+    "market": "CRYPTO",
+    "direction": "UP",
+    "price": 1005.8,
+    "triggers": [
+      "DONCHIAN_15",
+      "IMPULSE"
+    ],
+    "adx": 24.4,
+    "volume_ratio": 1.51,
+    "roc_pct": 65.85,
+    "ema_stack": true,
+    "timestamp": "2027-01-01T01:11:11.000942+00:00",
+    "first_detected": "2026-12-30T01:10:55.216711+00:00",
+    "last_updated": "2027-01-01T01:11:11.000942+00:00"
+  },
+  {
+    "type": "radar",
     "ticker": "UNIUSDT",
     "market": "CRYPTO",
     "direction": "UP",
@@ -119,23 +172,5 @@
     "timestamp": "2026-12-31T11:55:15.543344+00:00",
     "first_detected": "2026-12-30T01:10:57.394945+00:00",
     "last_updated": "2026-12-31T11:55:15.543344+00:00"
-  },
-  {
-    "type": "radar",
-    "ticker": "ZECUSDT",
-    "market": "CRYPTO",
-    "direction": "UP",
-    "price": 1055.2,
-    "triggers": [
-      "DONCHIAN_15",
-      "IMPULSE"
-    ],
-    "adx": 22.5,
-    "volume_ratio": 1.64,
-    "roc_pct": 45.86,
-    "ema_stack": true,
-    "timestamp": "2026-12-31T11:55:13.435339+00:00",
-    "first_detected": "2026-12-30T01:10:55.216711+00:00",
-    "last_updated": "2026-12-31T11:55:13.435339+00:00"
   }
 ]
